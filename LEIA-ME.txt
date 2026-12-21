@@ -1,0 +1,24 @@
+FL GESSO E PINTURAS — ATUALIZAÇÃO DO APLICATIVO
+
+O que mudou:
+- Nome atualizado para FL Gesso e Pinturas.
+- Serviços separados no seletor: Divisória em drywall, Forro em drywall, Forro aramado, Sanca de drywall, Closet em drywall e Pintura.
+- Ao trocar o serviço, a lista de materiais muda automaticamente para a lista daquele serviço.
+- Materiais, quantidades e preços continuam editáveis.
+- Área e mão de obra calculadas automaticamente.
+- Inclui salvar/recuperar orçamento, compartilhar resumo e gerar PDF pela impressão.
+
+COMO ATUALIZAR NO GITHUB:
+1. Abra o repositório que já contém o aplicativo.
+2. Entre em Add file > Upload files.
+3. Envie os arquivos desta pasta, incluindo a pasta icons.
+4. Se o GitHub perguntar, confirme substituir/atualizar os arquivos existentes.
+5. Toque em Commit changes.
+6. Em Settings > Pages, mantenha Deploy from a branch, main e /(root).
+7. Aguarde alguns minutos e abra o endereço publicado.
+
+IMPORTANTE:
+- Envie os arquivos descompactados, não o ZIP.
+- A pasta icons deve ser enviada junto.
+- Se o app já estiver instalado, feche e abra novamente após atualizar. Se necessário, remova o atalho antigo e adicione novamente pelo navegador.
+- Os valores e quantidades sugeridos são modelos editáveis, não cálculo técnico de consumo por m². Ajuste conforme projeto, fabricante e obra.
