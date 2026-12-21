@@ -1,0 +1,29 @@
+FL GESSO E PINTURAS — ATUALIZAÇÃO DO APLICATIVO
+
+O que mudou:
+- Nome atualizado para FL Gesso e Pinturas.
+- Serviços separados no seletor: Divisória em drywall, Forro em drywall, Forro aramado, Sanca de drywall, Closet em drywall e Pintura.
+- Ao trocar o serviço, a lista de materiais muda automaticamente para a lista daquele serviço.
+- Novo cálculo automático de materiais por m²: cada item tem consumo por m², unidade (kg, m, saco, pacote, unidade, rolo, balde etc.), quantidade calculada e preço unitário.
+- Você configura o índice de consumo uma vez para cada serviço; os índices ficam salvos neste aparelho e são reutilizados nos próximos orçamentos.
+- Ao informar comprimento, altura/largura e faces, o aplicativo calcula a área e multiplica pelo consumo de cada material.
+- Área, quantidades de materiais, custos e mão de obra são calculados automaticamente.
+- Inclui salvar/recuperar orçamento, compartilhar resumo e gerar PDF pela impressão.
+
+COMO ATUALIZAR NO GITHUB:
+1. Abra o repositório que já contém o aplicativo.
+2. Entre em Add file > Upload files.
+3. Envie os arquivos desta pasta, incluindo a pasta icons.
+4. Se o GitHub perguntar, confirme substituir/atualizar os arquivos existentes.
+5. Toque em Commit changes.
+6. Em Settings > Pages, mantenha Deploy from a branch, main e /(root).
+7. Aguarde alguns minutos e abra o endereço publicado.
+
+IMPORTANTE:
+- Envie os arquivos descompactados, não o ZIP.
+- A pasta icons deve ser enviada junto.
+- Se o app já estiver instalado, feche e abra novamente após atualizar. Se necessário, remova o atalho antigo e adicione novamente pelo navegador.
+- Os índices de consumo começam zerados porque o consumo real varia conforme projeto, espaçamento da estrutura, fabricante e método de instalação. Configure cada material antes de usar o orçamento.
+- Exemplo: se usa 1,2 kg de massa por m², informe 1,2 no campo Consumo/m², kg no campo Unidade e o preço de 1 kg no preço unitário. Para 0,08 saco por m², informe 0,08 e a unidade saco; o preço unitário deve ser o preço de um saco.
+- Para itens vendidos em pacote, saco, balde ou rolo, use a mesma unidade no consumo e no preço. O aplicativo calcula quantidades fracionadas; arredonde para a embalagem inteira ao comprar, se necessário.
+- Os índices ficam salvos no armazenamento local do navegador/aparelho. Se limpar os dados do navegador ou trocar de aparelho, será necessário configurar novamente.
